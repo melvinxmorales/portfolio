@@ -35,7 +35,7 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="../editorial.css?v=story">
+<link rel="stylesheet" href="../editorial.css?v=sub">
 </head>
 <body>
 
@@ -164,7 +164,7 @@
 </div>
 </div></section>
 <section class="sec"><div class="wrap">
-<div class="sec-h measure"><span class="eyebrow">06 &nbsp;Design</span><h2 class="fade">Flows, dialogs, panels and a ribbon that kept growing.</h2></div>
+<div class="sec-h measure"><span class="eyebrow">06 &nbsp;Design</span><h2 class="fade">Mapping every command, flow and dialog.</h2></div>
 <div class="measure fade">
 <p class="muted" style="margin-top:0">Before drawing screens, I mapped every command the add-in needed and decided how each one would open: as a dialog, or as a task pane beside the document. That framework set the rules every later screen followed.</p>
 </div>
@@ -189,20 +189,6 @@
 <figure class="fig fade"><a href="assets/netdocuments-wire-open.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-wire-open.jpg" alt="Wireframe of the Open dialog"></a><figcaption class="cap">Wireframe: Open, with repository, cabinet, client and workspace selectors</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-wire-saveas.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-wire-saveas.jpg" alt="Wireframe of the Save as dialog"></a><figcaption class="cap">Wireframe: Save as</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-wire-newversion.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-wire-newversion.jpg" alt="Wireframe of the Save as new version dialog"></a><figcaption class="cap">Wireframe: Save as new version, as its own dialog</figcaption></figure>
-</div>
-<div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
-<p class="muted" style="margin-top:0">The ribbon went through many iterations. It started with four commands and grew as new documents, co-authoring, apps and AI joined it, so I kept reworking the categories, when a command needs a dropdown, and which extra actions can live inside a single button. Other teams across the platform brought their features into it, such as PatternBuilder and AI, so the ribbon became a shared platform rather than a single feature.</p>
-</div>
-<div class="figs">
-<figure class="fig fade"><a href="assets/netdocuments-ribbon-first.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-first.jpg" alt="First ribbon concept with only Open, Save, Profile and Versions"></a><figcaption class="cap">1. The first ribbon concept: just open, save, profile and versions</figcaption></figure>
-<figure class="fig fade"><a href="assets/netdocuments-ribbon-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-early.jpg" alt="Early high fidelity ribbon exploration inside Word"></a><figcaption class="cap">2. Later: new documents, co-authoring, apps and AI join the ribbon</figcaption></figure>
-<figure class="fig fade"><a href="assets/netdocuments-session-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-session-early.jpg" alt="High fidelity Start session menu with open session, restricted session, check out, copy link and manage session"></a><figcaption class="cap">3. A high fidelity Start session menu. As we learned what CSPP+ allowed, it became open, private and invite only sessions</figcaption></figure>
-</div>
-<div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
-<p class="muted" style="margin-top:0">I set the standard for ribbon icons and drew the set myself in the Fluent style, built at several sizes and checked in light and dark themes so it sits naturally beside Microsoft&rsquo;s own.</p>
-</div>
-<div class="figs">
-<figure class="fig fade"><a href="assets/netdocuments-icons.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-icons.jpg" alt="Ribbon icon set drawn at several sizes"></a><figcaption class="cap">The ribbon icon set, drawn at several sizes</figcaption></figure>
 </div>
 </div></section>
 <section class="sec"><div class="wrap">
@@ -240,16 +226,31 @@
 <figure class="fig fade"><a href="assets/netdocuments-rec-ribbon.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-rec-ribbon.jpg" alt="Recommendations for the ribbon commands"></a><figcaption class="cap">Recommendations for the ribbon</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-rec-verbiage.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-rec-verbiage.jpg" alt="Recommendations for wording: Favorites and version language"></a><figcaption class="cap">Recommendations for wording</figcaption></figure>
 </div>
+<div class="subsec"><span class="eyebrow">What testing changed: the dialogs</span><h3 class="fade">Navigating by habit, not by structure.</h3></div>
 <div class="decisions" style="grid-template-columns:1fr">
-<div class="dec fade"><span class="num">The biggest change</span><h3>The dialogs: navigating by habit, not by structure</h3><p>Opening a document scored lowest of the four tasks, and what participants said pointed at the dialog. Our first dialogs asked people to navigate the way NetDocuments is organized: pick a repository, then a cabinet, then a client, then a workspace, then a folder. That is not how people think. With the selectors nested, some participants felt the dialog was &ldquo;lacking information or navigation,&rdquo; search often failed to surface the right results, and people kept asking to see their recent matters and clients. So we flipped the dialogs around what people actually use: recent locations, favorite locations, clients and quick access now come first.</p></div>
+<div class="dec fade"><span class="num">The biggest change</span><h3>Why the dialogs changed</h3><p>Opening a document scored lowest of the four tasks, and what participants said pointed at the dialog. Our first dialogs asked people to navigate the way NetDocuments is organized: pick a repository, then a cabinet, then a client, then a workspace, then a folder. That is not how people think. With the selectors nested, some participants felt the dialog was &ldquo;lacking information or navigation,&rdquo; search often failed to surface the right results, and people kept asking to see their recent matters and clients. So we flipped the dialogs around what people actually use: recent locations, favorite locations, clients and quick access now come first.</p></div>
 </div>
 <div class="figs two">
 <figure class="fig fade"><a href="assets/netdocuments-save-explore.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-save-explore.jpg" alt="Save exploration with recent clients and matters and a two step flow"></a><figcaption class="cap">Before: the tested Save dialog, organized the way the system is. Cabinet, then client, then workspace, then folder, with profiling as a second step</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-open-recents.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-open-recents.jpg" alt="Shipped Open dialog with a left navigation of Recent files, Favorite files, Favorite locations, Clients and Quick access"></a><figcaption class="cap">After: the shipped dialog&rsquo;s left navigation starts from habit. Recent files, Favorite files, Favorite locations and Clients come first, with Quick access to workspaces below</figcaption></figure>
 </div>
-<div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
-<p class="muted" style="margin-top:0">Testing changed four more things in the shipped add-in.</p>
+<div class="subsec"><span class="eyebrow">What testing changed: the ribbon</span><h3 class="fade">From four commands to a shared platform.</h3></div>
+<div class="measure fade">
+<p class="muted" style="margin-top:0">Testing changed the ribbon, and so did everything around it. It started with four commands and grew as new documents, co-authoring, apps and AI joined it. With each round, including what testing showed about New, Open and Save, I kept reworking the categories, when a command needs a dropdown, and which extra actions can live inside a single button. Other teams across the platform brought their features into it, such as PatternBuilder and AI, so the ribbon became a shared platform rather than a single feature.</p>
 </div>
+<div class="figs">
+<figure class="fig fade"><a href="assets/netdocuments-ribbon-first.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-first.jpg" alt="First ribbon concept with only Open, Save, Profile and Versions"></a><figcaption class="cap">1. The first ribbon concept: just open, save, profile and versions</figcaption></figure>
+<figure class="fig fade"><a href="assets/netdocuments-ribbon-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-early.jpg" alt="Early high fidelity ribbon exploration inside Word"></a><figcaption class="cap">2. Later: new documents, co-authoring, apps and AI join the ribbon</figcaption></figure>
+<figure class="fig fade"><a href="assets/netdocuments-session-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-session-early.jpg" alt="High fidelity Start session menu with open session, restricted session, check out, copy link and manage session"></a><figcaption class="cap">3. A high fidelity Start session menu. As we learned what CSPP+ allowed, it became open, private and invite only sessions</figcaption></figure>
+<figure class="fig fade"><a href="assets/netdocuments-ribbon-shipped.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-shipped.jpg" alt="The shipped NetDocuments ribbon in Word: New, Open, Save, Profile, Send, Access, Apps and Editor"></a><figcaption class="cap">4. The shipped ribbon: New on its own, one Save button, then Profile, Send and Access, with Apps and AI grouped at the end</figcaption></figure>
+</div>
+<div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
+<p class="muted" style="margin-top:0">I set the standard for ribbon icons and drew the set myself in the Fluent style, built at several sizes and checked in light and dark themes so it sits naturally beside Microsoft&rsquo;s own.</p>
+</div>
+<div class="figs">
+<figure class="fig fade"><a href="assets/netdocuments-icons.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-icons.jpg" alt="Ribbon icon set drawn at several sizes"></a><figcaption class="cap">The ribbon icon set, drawn at several sizes</figcaption></figure>
+</div>
+<div class="subsec"><span class="eyebrow">And four more changes</span><h3 class="fade">The details testing settled.</h3></div>
 <div class="impact">
 <div class="fade"><h3>New became its own command</h3><p>Fewer than half of participants looked for New document inside the Open menu. In the shipped ribbon, New sits on its own as the first button.</p></div>
 <div class="fade"><h3>Favorites, not Pinned</h3><p>Participants were unsure what Pinned meant, while Favorites was a word they already knew. The shipped Open and Save As dialogs use Favorite locations.</p></div>
