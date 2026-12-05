@@ -73,7 +73,7 @@
 <div class="vn-bar"><div class="vn-fill"></div></div>
 <span class="vn-time">0:00</span></div></div>
 </div></section>
-<div class="wrap"><figure class="cs-hero"><img src="assets/netdocuments-hero.jpg" alt="NetDocuments Word Add-in"></figure></div>
+<div class="wrap"><figure class="cs-hero"><img src="assets/netdocuments-word-web.jpg" alt="The NetDocuments Word Add-in ribbon in Word for the web"></figure></div>
 <section class="sec"><div class="wrap">
 <div class="sec-h measure"><span class="eyebrow">01 &nbsp;Overview</span><h2 class="fade">Bringing document management into Word.</h2></div>
 <div class="measure fade">
@@ -166,17 +166,17 @@
 <section class="sec"><div class="wrap">
 <div class="sec-h measure"><span class="eyebrow">06 &nbsp;Design</span><h2 class="fade">Mapping every command, flow and dialog.</h2></div>
 <div class="measure fade">
-<p class="muted" style="margin-top:0">Before drawing screens, I mapped every command the add-in needed and decided how each one would open: as a dialog, or as a task pane beside the document. That framework set the rules every later screen followed.</p>
-</div>
-<div class="figs">
-<figure class="fig fade"><a href="assets/netdocuments-framework.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-framework.jpg" alt="Framework mapping each ribbon command to a dialog or a task pane"></a><figcaption class="cap">The framework: every command mapped to a dialog or a task pane, then grouped for the ribbon</figcaption></figure>
-</div>
-<div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
-<p class="muted" style="margin-top:0">Then we mapped a user flow for every task: creating a document, opening, saving, saving a new version, opening read only, opening an older version and sharing. Every flow had to pass one test: can someone finish the task without leaving Word? Each one also covers the routes people already use in Word, like the File menu and Ctrl+S, and ends with a clear success or error state.</p>
+<p class="muted" style="margin-top:0">We started by mapping a user flow for every task: creating a document, opening, saving, saving a new version, opening read only, opening an older version and sharing. Every flow had to pass one test: can someone finish the task without leaving Word? Each one also covers the routes people already use in Word, like the File menu and Ctrl+S, and ends with a clear success or error state.</p>
 </div>
 <div class="figs">
 <figure class="fig fade"><a href="assets/netdocuments-flow-save.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-flow-save.jpg" alt="User flow for saving a new document from Word into NetDocuments"></a><figcaption class="cap">Saving a new document: through the NetDocuments ribbon, or through Word&rsquo;s own File menu, Ctrl+S and quick access toolbar, where NetDocuments appears as a storage provider</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-flows.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-flows.jpg" alt="All user flows for the add-in: save, open, save as new version, open as read only, open an old version and share"></a><figcaption class="cap">The full set of flows: save, open, new versions, read only, older versions and sharing, with success and error paths for each</figcaption></figure>
+</div>
+<div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
+<p class="muted" style="margin-top:0">With the flows set, and before drawing screens, I mapped every command the add-in needed and decided how each one would open: as a dialog, or as a task pane beside the document. That framework set the rules every later screen followed.</p>
+</div>
+<div class="figs">
+<figure class="fig fade"><a href="assets/netdocuments-framework.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-framework.jpg" alt="Framework mapping each ribbon command to a dialog or a task pane"></a><figcaption class="cap">The framework: every command mapped to a dialog or a task pane, then grouped for the ribbon</figcaption></figure>
 </div>
 <div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
 <p class="muted" style="margin-top:0">From there I grouped the commands into ribbon sections, folded Save, Save as and Save as new version into one split button, and wireframed the main view, the side panel and each dialog before moving to high fidelity.</p>
@@ -241,7 +241,7 @@
 <div class="figs">
 <figure class="fig fade"><a href="assets/netdocuments-ribbon-first.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-first.jpg" alt="First ribbon concept with only Open, Save, Profile and Versions"></a><figcaption class="cap">1. The first ribbon concept: just open, save, profile and versions</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-ribbon-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-early.jpg" alt="Early high fidelity ribbon exploration inside Word"></a><figcaption class="cap">2. Later: new documents, co-authoring, apps and AI join the ribbon</figcaption></figure>
-<figure class="fig fade"><a href="assets/netdocuments-session-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-session-early.jpg" alt="High fidelity Start session menu with open session, restricted session, check out, copy link and manage session"></a><figcaption class="cap">3. A high fidelity Start session menu. As we learned what CSPP+ allowed, it became open, private and invite only sessions</figcaption></figure>
+<figure class="fig fade"><a href="assets/netdocuments-session-early.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-session-early.jpg" alt="High fidelity Start session menu with open session, restricted session, check out, copy link and manage session"></a><figcaption class="cap">3. The Start session menu in high fidelity. As we learned what CSPP+ allowed, it became open, private and invite only sessions</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-ribbon-shipped.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-ribbon-shipped.jpg" alt="The shipped NetDocuments ribbon in Word: New, Open, Save, Profile, Send, Access, Apps and Editor"></a><figcaption class="cap">4. The shipped ribbon: New on its own, one Save button, then Profile, Send and Access, with Apps and AI grouped at the end</figcaption></figure>
 </div>
 <div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
@@ -261,32 +261,30 @@
 <section class="sec"><div class="wrap">
 <div class="sec-h measure"><span class="eyebrow">08 &nbsp;What shipped</span><h2 class="fade">NetDocuments, right where attorneys work.</h2></div>
 <div class="measure fade">
-<p class="muted" style="margin-top:0">The shipped add-in brings NetDocuments natively into the Word ribbon. Attorneys open documents from any client matter, save back to the right location with the required details, and reach version history, all without leaving Word.</p>
+<p class="muted" style="margin-top:0">The shipped add-in brings NetDocuments natively into the Word ribbon. People create new documents, open them from any client matter, save back to the right location with the required details, and create versions, all without leaving Word. Everything saves back to NetDocuments, where it stays secure and compliant.</p>
 </div>
-<div class="decisions">
-<div class="dec fade"><span class="num">Before</span><h3>Work in Word, manage in the browser</h3><p>Attorneys drafted in Word, then switched to the NetDocuments web app to open files, save changes, create versions and add required details. Files saved locally fell outside the firm&rsquo;s security.</p></div>
-<div class="dec fade"><span class="num">After</span><h3>Everything from the ribbon</h3><p>People create new documents, open them, save, and create versions without switching screens, and everything saves back to NetDocuments, where it stays secure and compliant.</p></div>
+<div class="figs">
+<figure class="fig fade"><a href="assets/netdocuments-word-web.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-word-web.jpg" alt="The NetDocuments ribbon in Word for the web"></a><figcaption class="cap">The add-in today: NetDocuments in the Word ribbon, in Word for the web</figcaption></figure>
 </div>
 <div class="figs two">
-<figure class="fig fade"><a href="assets/netdocuments-launch-open.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-launch-open.jpg" alt="Word Open screen with NetDocuments listed as a location"></a><figcaption class="cap">On launch: Word&rsquo;s own Open screen, with NetDocuments as a location</figcaption></figure>
+<figure class="fig fade"><a href="assets/netdocuments-word-desktop.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-word-desktop.jpg" alt="The NetDocuments ribbon in the Word desktop app"></a><figcaption class="cap">The same ribbon in the Word desktop app</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-5.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-5.jpg" alt="Save split button with save changes, save as and save as new version"></a><figcaption class="cap">One Save button with three paths: save changes, save as, or save as new version</figcaption></figure>
 </div>
-<div class="figs two">
-<figure class="fig fade"><a href="assets/netdocuments-word-web.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-word-web.jpg" alt="The NetDocuments ribbon in Word for the web"></a><figcaption class="cap">The add-in today in Word for the web</figcaption></figure>
-<figure class="fig fade"><a href="assets/netdocuments-word-desktop.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-word-desktop.jpg" alt="The NetDocuments ribbon in the Word desktop app"></a><figcaption class="cap">The same ribbon in the Word desktop app</figcaption></figure>
-</div>
 <div class="decisions" style="grid-template-columns:1fr">
-<div class="dec fade"><span class="num">Live today</span><h3>The foundation for co-authoring</h3><p>The add-in and the CSPP+ integration built the foundation for co-authoring across NetDocuments. Today people start a session from the NetDocuments web app: open a document and choose to co-author in Word for desktop, which is the default, co-author in Word for the web, or check it out the traditional way. The document opens in a live co-authoring session in Word, and the file list shows that it is being co-authored. Starting and managing sessions from the Word ribbon, with the open, private and invite only types, is the next release.</p></div>
+<div class="dec fade"><span class="num">Live today</span><h3>The foundation for co-authoring</h3><p>The add-in and the CSPP+ integration built the foundation for co-authoring across NetDocuments. Through CSPP+, NetDocuments shows up inside Word itself, in Word&rsquo;s own Open screen next to the other places people store files. Today people start a session from the NetDocuments web app: open a document and choose to co-author in Word for desktop, which is the default, co-author in Word for the web, or check it out the traditional way. The document opens in a live co-authoring session in Word, and the file list shows that it is being co-authored. Starting a session from inside Word, with the open, private and invite only types, is designed and waiting on backend engineering work, so for now sessions start from NetDocuments.</p></div>
 </div>
 <div class="figs two">
+<figure class="fig fade"><a href="assets/netdocuments-launch-open.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-launch-open.jpg" alt="Word Open screen with NetDocuments listed as a location"></a><figcaption class="cap">Through CSPP+, NetDocuments shows up in Word&rsquo;s own Open screen as a location, so opening a document starts from Word itself</figcaption></figure>
 <figure class="fig fade"><a href="assets/netdocuments-coauth-menu.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-coauth-menu.jpg" alt="NetDocuments open menu with Co-author in Word for desktop, Co-author in Word for the web and Check out"></a><figcaption class="cap">Starting from NetDocuments: co-author in Word for desktop by default, in Word for the web, or check out</figcaption></figure>
+</div>
+<div class="figs">
 <figure class="fig fade"><a href="assets/netdocuments-coauth-row.jpg" target="_blank" rel="noopener"><img src="assets/netdocuments-coauth-row.jpg" alt="NetDocuments file list showing a document being co-authored by one person"></a><figcaption class="cap">The file list shows a document is in a co-authoring session, and who is in it</figcaption></figure>
 </div>
 </div></section>
 <section class="sec"><div class="wrap">
 <div class="sec-h measure"><span class="eyebrow">09 &nbsp;Outcomes and what&rsquo;s next</span><h2 class="fade">Early adoption: growing, with a clear gap to close.</h2></div>
 <div class="measure fade">
-<p class="muted" style="margin-top:0">The add-in went generally available in November 2026, together with co-authoring. Usage tracking only started in August, during the private preview, so this is an early read rather than a verdict. Through the preview, weekly users held steady at around 300. The first full week after GA brought nearly 500, with roughly three times the usual number of new customer users. In the same period, the Word add-in was launched far more than the new Excel and PowerPoint add-ins.</p>
+<p class="muted" style="margin-top:0">The add-in went generally available in November 2026, together with co-authoring. These numbers come from Pendo, our product analytics tool. Tracking for the add-in only started in August, during the private preview, so this is an early read rather than a verdict. Through the preview, weekly users held steady at around 300. The first full week after GA brought nearly 500, with roughly three times the usual number of new customer users. In the same period, the Word add-in was launched far more than the new Excel and PowerPoint add-ins.</p>
 </div>
 <div class="metrics fade">
 <div class="metric"><b>~500</b><p>Weekly users in the first full week after GA, up from around 300 a week during the preview</p></div>
@@ -304,11 +302,11 @@
 <div class="dec fade"><span class="num">Signal 03</span><h3>The gap: from opening it to using it</h3><p>About a quarter of people return in their first week, settling near one in eight each week after. Only one in four reach a file action, with Open used most, then Save as, New and Save. Several actions shipped recently or are not tracked yet, so the real share is likely higher, but this is the gap I would design for next.</p></div>
 </div>
 <div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
-<p class="muted" style="margin-top:0">Launch counts show adoption, not value. After GA I reviewed how people use the add-in and found the team had reliability and platform targets but no success target for the add-in itself. I recommended outcome events (whether a save succeeds and how long it takes to reach a saved document), targets for weekly retention and for how many users reach the core open and save flows, and adding satisfaction and task success questions to the post launch research already planned.</p>
+<p class="muted" style="margin-top:0">Launch counts show adoption, not value. After GA I reviewed the Pendo data on how people use the add-in and found the team had reliability and platform targets but no success target for the add-in itself. I recommended outcome events (whether a save succeeds and how long it takes to reach a saved document), targets for weekly retention and for how many users reach the core open and save flows, and adding satisfaction and task success questions to the post launch research already planned.</p>
 </div>
 <div class="impact">
 <div class="fade"><h3>Net new Word Add-in shipped</h3><p>A production ready add-in that meets attorneys inside the tool that drives their entire day, and the first native NetDocuments surface in Microsoft 365.</p></div>
-<div class="fade"><h3>Co-authoring, with control next</h3><p>The co-authoring foundation is live. The open, private and invite only sessions bring control into the ribbon next, with the editing control and visibility compliance teams require.</p></div>
+<div class="fade"><h3>Co-authoring, with control next</h3><p>The co-authoring foundation is live. The open, private and invite only sessions are designed to bring that control into the ribbon once the backend can start sessions from Word, with the editing control and visibility compliance teams require.</p></div>
 <div class="fade"><h3>Compliance held</h3><p>All firm metadata, versioning and audit trail requirements were met in the shipped product, closing the local-save exposure that the old workflow created.</p></div>
 </div>
 <div class="quote fade"><p>Next time I would define success metrics at kickoff, not after ship.</p><cite>What I would do differently</cite></div>
