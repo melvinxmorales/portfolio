@@ -80,7 +80,7 @@
 <p class="lede muted" style="margin-top:0">Attorneys spend most of their day in Word, but had to leave it to open, save, version and profile their documents. I led the design of a net new Word Add-in that brings NetDocuments into the Word ribbon.</p>
 </div>
 <dl class="rows measure fade">
-<div class="row"><dt>The problem</dt><dd>Constant trips to the browser, one editor at a time, and compliance risk from local saves</dd></div>
+<div class="row"><dt>The problem</dt><dd>Constant trips out of Word to the NetDocuments web app, one editor at a time, and compliance risk from local saves</dd></div>
 <div class="row"><dt>The tension</dt><dd>Attorneys wanted to write together, but not at the cost of control, and only within Microsoft&rsquo;s rules</dd></div>
 <div class="row"><dt>The result</dt><dd>Generally available in November 2026, with co-authoring, and 3x new customer users in the first full week</dd></div>
 </dl>
@@ -103,13 +103,13 @@
 <section class="sec"><div class="wrap">
 <div class="sec-h measure"><span class="eyebrow">02 &nbsp;The problem</span><h2 class="fade">Legal work happens in Word. Document management did not.</h2></div>
 <dl class="rows measure fade">
-<div class="row"><dt>Focus</dt><dd>Every trip to the browser to open, save, version or profile a file broke concentration</dd></div>
+<div class="row"><dt>Focus</dt><dd>Every trip out of Word to open, save, version or profile a file broke concentration</dd></div>
 <div class="row"><dt>Bottlenecks</dt><dd>Check out meant only one person could edit a document at a time</dd></div>
 <div class="row"><dt>Compliance</dt><dd>Documents saved locally, outside NetDocuments, created real exposure for firms</dd></div>
 </dl>
 <div class="quote fade"><p>I lose my train of thought every time I have to go back to the browser to save or check a version. I just want to stay in Word and do my work.</p><cite>Senior associate attorney, user research interview</cite></div>
 <div class="measure fade" style="margin-top:clamp(40px,5vw,64px)">
-<p class="muted" style="margin-top:0">For the business, co-authoring in desktop Word was one of the gaps customers raised most. The browser was not enough: it shifts pagination and fonts, which matters for briefs.</p>
+<p class="muted" style="margin-top:0">For the business, co-authoring in desktop Word was one of the gaps customers raised most. Word for the web alone was not enough: it shifts pagination and fonts, which matters for briefs. The add-in had to work in both web and desktop.</p>
 </div>
 <div class="impact">
 <div class="fade"><h3>Close the desktop Word gap</h3><p>Real co-authoring where attorneys already draft, to win and keep the firms that need it.</p></div>
@@ -123,13 +123,13 @@
 <p class="muted" style="margin-top:0">Three bets guided every decision.</p>
 </div>
 <div class="principles" style="margin-top:clamp(26px,3vw,40px)">
-<div class="pr fade"><h3>Meet them where they draft</h3><p>Desktop Word first, Microsoft&rsquo;s own patterns, and no step that sends people to a browser.</p></div>
+<div class="pr fade"><h3>Meet them where they draft</h3><p>Desktop Word first, Microsoft&rsquo;s own patterns, and no step that sends people out of Word.</p></div>
 <div class="pr fade"><h3>Control drives adoption</h3><p>Attorneys only co-author if they trust it. Control is designed in, not added later.</p></div>
 <div class="pr fade"><h3>A platform, not a feature</h3><p>Build the ribbon so other teams, and AI, can live in it next.</p></div>
 </div>
 <ol class="flow fade" style="--n:4;margin-top:clamp(44px,5vw,72px)">
 <li><span class="num">Step 01</span><h3>Understand the platform</h3><p>Learn what Microsoft&rsquo;s co-authoring program allows before promising anything.</p></li>
-<li><span class="num">Step 02</span><h3>Understand the people</h3><p>Research the real pain points: the browser, check out, and fear of losing control.</p></li>
+<li><span class="num">Step 02</span><h3>Understand the people</h3><p>Research the real pain points: leaving Word, check out, and fear of losing control.</p></li>
 <li><span class="num">Step 03</span><h3>Map before drawing</h3><p>Flows, then a command framework, then wireframes, then high fidelity.</p></li>
 <li><span class="num">Step 04</span><h3>Build together, then test</h3><p>Design and engineering in the same conversations, then usability tests to settle the details.</p></li>
 </ol>
@@ -139,7 +139,7 @@
 <dl class="rows measure fade">
 <div class="row"><dt>I owned</dt><dd>End to end UX, from research to launch: discovery, synthesis workshops, and the ribbon itself, its buttons, panels and icon set</dd></div>
 <div class="row"><dt>Second designer</dt><dd>I delegated parts of the research and exploration</dd></div>
-<div class="row"><dt>Product manager</dt><dd>Aligned on priorities; the research reframed feature priority in the PRD</dd></div>
+<div class="row"><dt>Product manager</dt><dd>Set priorities together, with research as the deciding input: control first, which led to the three session types</dd></div>
 <div class="row"><dt>Engineering</dt><dd>Word and Microsoft 365 teams. As they uncovered what Office and CSPP+ would allow, the design moved with them, not after a handoff</dd></div>
 <div class="row"><dt>Other teams</dt><dd>PatternBuilder and AI brought their features into the ribbon</dd></div>
 </dl>
@@ -154,12 +154,11 @@
 <div class="figs three">
 <figure class="fig fade"><img src="assets/netdocuments-1.jpg" alt="Executive summary: co-authoring is wanted, but adoption needs control and session visibility"><figcaption class="cap">Summary: co-authoring is wanted, but adoption needs control</figcaption></figure>
 <figure class="fig fade"><img src="assets/netdocuments-2.jpg" alt="In-product modal used to recruit research participants during live Word sessions"><figcaption class="cap">The in-product recruiting modal</figcaption></figure>
-<figure class="fig fade"><img src="assets/netdocuments-3.jpg" alt="Research takeaways: editing control and document history were the top priorities"><figcaption class="cap">Top priorities: editing control and document history</figcaption></figure>
+<figure class="fig fade"><img src="assets/netdocuments-3.jpg" alt="Research takeaways slide"><figcaption class="cap">Research takeaways: control came first</figcaption></figure>
 </div>
 <div class="impact">
 <div class="fade"><h3>Word is the workspace</h3><p>Every participant opened Word first. Leaving it, even briefly, was a hard adoption blocker.</p></div>
 <div class="fade"><h3>Control matters as much as collaboration</h3><p>Even eager users did not want others overwriting their edits. Session control was non-negotiable.</p></div>
-<div class="fade"><h3>History over new versions</h3><p>People wanted change history and revert more than auto versions on close, which reframed the PRD.</p></div>
 </div>
 </div></section>
 <section class="sec"><div class="wrap">
